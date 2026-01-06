@@ -1,0 +1,8 @@
+
+{
+  "rateLimits": {
+    "default": { "limit": 60, "window": 60 },
+    "login": { "limit": 5, "window": 60 }
+  },
+  "abuseThreshold": 200
+}
